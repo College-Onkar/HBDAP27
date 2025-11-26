@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <title>Birthday Card</title>
+</head>
+<body>
+  <div class="birthdayCard">
+    <div class="cardFront">
+      <img src="pop.jpeg" alt="Birthday photo" class="birthday-photo"/>
+      <div class="front-text">
+        <h3 class="happy">Happy</h3>
+        <h2 class="bday">Birthday</h2>
+        <h3 class="toyou">Akhilesh</h3>
+      </div>
+      <div class="wrap-deco">
+        <div class="decorations"></div>
+        <div class="decorationsTwo"></div>
+      </div>
+      <div class="wrap-decoTwo">
+        <div class="decorations"></div>
+        <div class="decorationsThree"></div>
+      </div>
+      <div class="plate">
+        <div class="cake"></div>
+        <div class="flame"></div>
+      </div>
+    </div>
+    <div class="cardInside">
+      <div class="wishes">
+        <p class="korean-title"><strong>Many many happy returns of the day</strong></p>
+        <p>Hey buddy.</p>
+        <p>Today's your birthday. Happy Birthday Akhilesh. It has been nearly 2+ years since we met and I never had much hopes of finding good friends in college. However you proved me wrong, thank you for being the amazing friend you are. The random moments of fun, jokes and stupid moments are something I will cherish forever. </p>
+        <p>Here's to you, to everything you have done, everything you will do, and to one more amazing semester together. I wish you and your loved ones fortune and good health. Have a great day :D </p>
+        <p class="name">Onkar</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Toggle card open/close on click for mobile
+    const card = document.querySelector('.birthdayCard');
+    
+    card.addEventListener('click', function() {
+      this.classList.toggle('opened');
+    });
+  </script>
+</body>
+</html>
